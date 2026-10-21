@@ -87,44 +87,44 @@ async function loadLanguage(lang) {
 //#region Q, intert comment //
 
 // Ejecutar cuando todo se haya renderizado
-window.addEventListener('resize', addLineComments);
+// window.addEventListener('resize', addLineComments);
 
-function addLineComments() {
-    const paragraphs = document.querySelectorAll('.q');    
+// function addLineComments() {
+//     const paragraphs = document.querySelectorAll('.q');    
 
-    paragraphs.forEach(container => {
-        // Limpiar comentarios previos
-        container.querySelectorAll('.line-comment').forEach(span => span.remove());
+//     paragraphs.forEach(container => {
+//         // Limpiar comentarios previos
+//         container.querySelectorAll('.line-comment').forEach(span => span.remove());
 
-        // Recorremos solo nodos de texto directos y elementos de bloque
-        container.childNodes.forEach(node => {
-            if (node.nodeType === Node.TEXT_NODE || node.nodeType === Node.ELEMENT_NODE  /* && node.tagName != 'br'*/) {
-                const range = document.createRange();
-                range.selectNodeContents(node);
-                const rects = range.getClientRects();
+//         // Recorremos solo nodos de texto directos y elementos de bloque
+//         container.childNodes.forEach(node => {
+//             if (node.nodeType === Node.TEXT_NODE || node.nodeType === Node.ELEMENT_NODE  /* && node.tagName != 'br'*/) {
+//                 const range = document.createRange();
+//                 range.selectNodeContents(node);
+//                 const rects = range.getClientRects();
 
-                for (let rect of rects) {
-                    const comment = document.createElement('span');
-                    comment.className = 'line-comment';
-                    comment.textContent = '//';
-                    comment.style.top = `${rect.top - container.getBoundingClientRect().top}px`;
-                    container.appendChild(comment);
-                }
-            }
-        });
-    });
-}
+//                 for (let rect of rects) {
+//                     const comment = document.createElement('span');
+//                     comment.className = 'line-comment';
+//                     comment.textContent = '//';
+//                     comment.style.top = `${rect.top - container.getBoundingClientRect().top}px`;
+//                     container.appendChild(comment);
+//                 }
+//             }
+//         });
+//     });
+// }
 
 
 //#endregion
 
 //#region Parallax
 
-window.addEventListener('scroll', () => {
-  const scrollY = window.scrollY;
-  document.querySelector('.parallax-1').style.transform = `translateY(${scrollY * 0.3}px) scale(0.75)`;
-  document.querySelector('.parallax-2').style.transform = `translateY(${scrollY * 0.6}px) scale(0.50)`;
-});
+// window.addEventListener('scroll', () => {
+//   const scrollY = window.scrollY;
+//   document.querySelector('.parallax-1').style.transform = `translateY(${scrollY * 0.3}px) scale(0.75)`;
+//   document.querySelector('.parallax-2').style.transform = `translateY(${scrollY * 0.6}px) scale(0.50)`;
+// });
 
 //#endregion
 });

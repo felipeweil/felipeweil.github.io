@@ -26,8 +26,8 @@
   },
   {
     "Key": "txt_AboutMe",
-    "EN": "Responsible and committed. I enjoy learning new things and I am interested in improving the efficiency of my process. <br> <br> I consider myself a perceptive designer, focused on the sensorial. Within the projects I work on I tend to focus on the visual part while I give importance to the user experience.",
-    "ES": "Responsable y comprometido. Disfruto de aprender cosas nuevas y me intereso por mejorar la eficacia de mi proceso. <br> <br> Me considero un diseñador perceptivo, volcado en lo sensorial. Dentro de los proyectos en los que trabajo tiendo a enfocarme en la parte visual mientras que le doy importancia a la experiencia de usuario."
+    "EN": "<span class='strong-txt'>I design experiences by blending sound, visuals, narrative, and space so that users can connect with the world.</span> <br> <br> With a background in mechanics design, UI/UX, user research, accessibility, and narrative, I turn feelings into experiences. In my spare time I work on graphic design projects and compose music. I consider myself a curious person and strive to cultivate an eye for detail that I carry into my work.",
+    "ES": "<span class='strong-txt'>Diseño experiencias mezclando sonido, visual, narrativa y espacio para que el usuario conecte con el mundo.</span> <br> <br> Con experiencia en diseño de mecánicas, UI/UX, investigación con usuarios, accesibilidad y narrativa, convierto sensaciones en experiencias. En mi tiempo libre hago proyectos gráficos y compongo música. Me considero curioso y trato de cultivar atención al detalle para trasladarlo al espacio de trabajo."
   },
   {
     "Key": "title_ContactInfo",
@@ -76,13 +76,13 @@
   },
   {
     "Key": "h2_Coloratura",
-    "EN": "class <span class=\"title-txt\">Coloratura</span> : Internship <br> <br>",
-    "ES": "class <span class=\"title-txt\">Coloratura</span> : Prácticas en empresa <br> <br>"
+    "EN": "<span class=\"title-txt\">Coloratura</span> : Internship <br> <br>",
+    "ES": "<span class=\"title-txt\">Coloratura</span> : Prácticas en empresa <br> <br>"
   },
   {
     "Key": "txt_Coloratura_Description",
     "EN": "",
-    "ES": "Una <span class=\"genre-txt\">aventura narrativa</span> diseñada para ser jugada sin elementos visuales. Es interesante y divertido tanto para <span class=\"strong-txt\">jugadores invidentes</span> como videntes.\n<span class=\"subtle-txt\"> */</span>"
+    "ES": "Una experiencia narrativa diseñada para jugarse sin depender de la vista. Utiliza el audio 3D para orientarte, resolver puzles musicales y descubrir un mundo donde escuchar es la única forma de avanzar."
   },
   {
     "Key": "",
