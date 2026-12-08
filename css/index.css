@@ -67,6 +67,7 @@
     --btn-border-radius: 12px;
     --txt-weight: 600;
     --tab-size: 2rem;
+    line-height: 1.8rem;
     
     --transition: 0.2s;
 }
@@ -647,6 +648,10 @@ button:active {
     max-width: 300px;
 }
 
+#img-case {
+    max-width: 15vw;
+}
+
 
 
 
@@ -722,14 +727,14 @@ a.game-card {
 
 }
 
-@keyframes spin-img {
+/* @keyframes spin-img {
     0% {
         transform: rotate(0deg);
     }
     100% {
         transform: rotate(360deg);
     }
-}
+} */
 
 
 
