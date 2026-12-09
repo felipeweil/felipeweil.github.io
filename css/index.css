@@ -662,7 +662,7 @@ button:active {
 /* PROJECTS CONTENT */
 .project-cont {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
 }
@@ -692,13 +692,13 @@ button:active {
     /* min-height: 33.3vh; */
     margin: 2rem 0px;
 }
-.game-container:hover {
+/* .game-container:hover {
     box-shadow: var(--shadow-high);
     transform: scale(1.03);
     img {
         animation: spin-img 5s linear infinite;
     }
-}
+} */
 .game-container:active {
     box-shadow: var(--shadow-mid);
     transform: scale(1);
