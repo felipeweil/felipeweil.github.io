@@ -158,6 +158,10 @@ h1 {
     font-size: 2rem;
 }
 
+h3 {
+    font-size: var(--gameTitle-size);
+}
+
 .title-txt {
     font-size: var(--gameTitle-size);
     color: var(--title-color);

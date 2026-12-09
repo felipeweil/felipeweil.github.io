@@ -1,0 +1,31 @@
+
+[
+  {
+    "Title": "Investigador académico",
+    "Where": "ECSIT at UDIT",
+    "Description": "Colaborando con ECSIT —Grupo de investicación de Tecnología e Innovación desde y para la Educación, la Cultura y la Sociedad.",
+    "Desde": "Nov 2026",
+    "Hasta": "presente"
+  },
+  {
+    "Title": "Game Designer",
+    "Where": "Outlander Co.",
+    "Description": "Creando propuestas de juego y desarrollando un proyecto push-your luck. Prototipando con IA para agilizar procesos y crear propuestas de calidad para el equipo.",
+    "Desde": "Oct 2026",
+    "Hasta": "presente"
+  },
+  {
+    "Title": "Game Designer",
+    "Where": "Nakama Game Studio",
+    "Description": "",
+    "Desde": "Mar 2025",
+    "Hasta": "Jul 2025"
+  },
+  {
+    "Title": "Grado en Diseño y Desarrollo de Videojuegos, mención Diseño",
+    "Where": "UDIT",
+    "Description": "",
+    "Desde": "Sep 2022",
+    "Hasta": "Jun 2026"
+  }
+]
