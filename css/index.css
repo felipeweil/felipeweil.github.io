@@ -408,25 +408,6 @@ button:active {
     }
 }
 
-.parallax-1 {
-    position: absolute;
-    z-index: -1;
-    opacity: 50%;
-}
-.parallax-2 {
-    position: absolute;
-    z-index: -2;
-    opacity: 25%;
-
-    left: 50%;
-}
-
-
-
-
-
-
-
 
 
 
@@ -619,12 +600,6 @@ button:active {
 .q {
     position: relative;
     margin-left: var(--tab-size);
-}
-.q .line-comment {
-    position: absolute;
-    left: -2rem;
-    color: var(--subtle-color);
-    pointer-events: none;
 }
 
 .keys::before {
