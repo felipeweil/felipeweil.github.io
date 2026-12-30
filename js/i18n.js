@@ -2,7 +2,7 @@
 // Para reconectarla: incluir este script en la página, volver a poner
 // los botones #lang-es y #lang-en, y mantener los atributos data-i18n.
 
-$(document).ready(function () {
+document.addEventListener("DOMContentLoaded", function () {
     const stored = localStorage.getItem("lang") || "EN";
     loadLanguage(stored);
 

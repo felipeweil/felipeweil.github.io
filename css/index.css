@@ -63,7 +63,6 @@
     
     --gameTitle-size: 1.5rem;
     --border-size: 0.2rem;
-    --border-radius: 35px;
     --btn-border-radius: 12px;
     --txt-weight: 600;
     --tab-size: 2rem;
@@ -139,7 +138,7 @@ section {
     margin: 2rem 0vw;
 }
 
-ul, ol, .keys {
+ul, ol {
     padding-left: var(--tab-size);
 }
 
@@ -185,23 +184,6 @@ h3 {
     font-weight: var(--txt-weight);
 }
 
-.img-txt {
-    color: var(--subtle-color);
-    background-color: var(--contrast-color);
-    
-    padding: 5px 10px;
-    width: fit-content;
-    
-    position: absolute;
-    bottom: 100%;
-    opacity: 0;
-}
-
-.small-txt {
-    color: var(--subtle-color);
-    font-size: 0.75rem;
-}
-
 /* ICONS */
 .icon {
    /* Add dimensions to span */
@@ -239,10 +221,6 @@ h3 {
 
 
 /* FORMAT CLASSES */
-.mobile {
-    display: none;
-}
-
 .div-cont {
     box-sizing: border-box;
     background-color: var(--bg-color);
@@ -257,19 +235,8 @@ h3 {
 }
 
 img, #img-border {
-    /* width: 145px;
-    height: 145px; */
     border: 2px solid #00000000;
     transition: var(--transition);
-}
-
-.img-cont {
-    width: fit-content;
-}
-
-.img-cont:hover .img-txt, .img-cont:hover #img-border{
-    border-color: var(--contrast-color);
-    opacity: 1;
 }
 
 button {
@@ -576,57 +543,6 @@ button:active {
     position: relative;
 }
 
-/* COMMENTS, KEYS & REGIONS, PROGRAMMING LANGUAJE */
-.region::before {
-    content: "#region \A \A";
-    white-space: pre;
-}
-.region::after {
-    content: "\A #endregion";
-    white-space: pre;
-}
-.region::before, .region::after {
-    color: var(--subtle-color);
-    transition: var(--transition);
-}
-.region.q::before, .region.q::after, .q .region::before, .q .region::after { 
-    position: relative;
-    left: -2rem;
-}
-.region {
-    margin: 1rem 0rem;
-}
-
-.q {
-    position: relative;
-    margin-left: var(--tab-size);
-}
-
-.keys::before {
-    content: "{";
-}
-.keys::after {
-    content: "}";
-}
-.keys::before, .keys::after {
-    color: var(--subtle-color);
-    position: relative;
-    left: -2rem;
-    transition: var(--transition);
-}
-
-#name-img img, #gamedesign-img img{
-    width: 100%;
-    height: 100%;
-    object-fit: fill;
-}
-#name-img img{
-    max-width: 500px;
-}
-#gamedesign-img img{
-    max-width: 300px;
-}
-
 #img-case {
     max-width: 15vw;
 }
@@ -646,24 +562,6 @@ button:active {
     justify-content: center;
 }
 
-.end-txt { /* start & end processes of flux diagram */
-    color: var(--bg-color);
-    background-color: var(--subtle-color);
-    
-    padding: 10px 20px;
-    width: fit-content;
-
-    border-radius: var(--border-radius);
-}
-
-#semicolon {
-    position: absolute;
-    top: 50%;
-    left: 87.3%;
-    transform: translate(-50%, -50%);
-}
-
-
 .game-container {
     position: relative;
     box-sizing: border-box;
@@ -671,13 +569,6 @@ button:active {
     /* min-height: 33.3vh; */
     margin: 2rem 0px;
 }
-/* .game-container:hover {
-    box-shadow: var(--shadow-high);
-    transform: scale(1.03);
-    img {
-        animation: spin-img 5s linear infinite;
-    }
-} */
 .game-container:active {
     box-shadow: var(--shadow-mid);
     transform: scale(1);
@@ -705,17 +596,6 @@ a.game-card {
     align-items: center;
 
 }
-
-/* @keyframes spin-img {
-    0% {
-        transform: rotate(0deg);
-    }
-    100% {
-        transform: rotate(360deg);
-    }
-} */
-
-
 
 .game-mask-container {
     position: absolute;
@@ -757,71 +637,8 @@ a.game-card {
     }
 }
 
-/* LINES */
 .parent {
     position: relative;
-}
-
-#table-of-cont {
-    box-sizing: border-box;
-    width: 16.6%;
-    height: 12,5vh;
-    display: flex;
-    flex-direction: column;
-    /* gap: 30px; */
-    /* justify-content: center; */
-    align-items: center;
-}
-
-.diamond {
-    width: 40px;
-    height: 34px;
-    background-color: var(--contrast-color);
-    transform: rotate(30deg) skew(-30deg);
-    /* z-index: 2; */
-}
-
-#open {
-    background-color: var(--bg-color);
-    border-width: var(--border-size);
-}
-
-#section-txt {
-    position: absolute;
-    top: -10px;
-    left: 150%;
-}
-
-.section-line {
-    border-width: var(--border-size) var(--border-size) 0rem 0rem;
-    width: 8.2vw;
-    height: 150px;
-    border-top-right-radius: var(--border-radius);
-    
-    position: absolute;
-    top: 47%;
-    left: 50%;
-    z-index: -1;
-}
-
-.enter-line {
-    border-width: 0rem 0rem var(--border-size) var(--border-size);
-    /* box-sizing: border-box; */
-    width: 70.7%;
-    height: 125px;
-    border-bottom-left-radius: var(--border-radius);
-    
-    position: absolute;
-    left: 16.6%;
-    bottom: 50%;
-
-    z-index: -1;
-}
-
-.vert-line {
-    width: var(--border-size);
-    height: 2REM;
-    background-color: var(--contrast-color);
 }
 
 
@@ -872,44 +689,11 @@ a.game-card {
     }
     .game-card {
         flex-direction: column;
-        img {
-            animation: spin-img 5s linear infinite;
-        }
-    }
-
-    #table-of-cont{
-        width: 100%;
-    }
-    .section-line, .enter-line, #semicolon{
-        display: none;
-    }
-    
-    .mobile {
-        display: block;
-        position: absolute;
-        top: 6rem;
-        height: 10rem;
-        z-index: -1;
     }
 
     #footer-cont {
         padding: 2rem 10%;
     }
-
-    /* #table-of-cont{
-        width: 10%;
-    }
-    .section-line {
-        display: none;
-    }
-    .enter-line {
-        width: 90%;
-        left: 5%;
-        height: 17rem;
-    }
-    #semicolon {
-        left: 95%;
-    } */
 }
 
 /* Nivel 2: Tablet pequeña / móvil grande (máx. 768px) */

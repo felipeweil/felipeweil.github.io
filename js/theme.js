@@ -2,7 +2,7 @@
 // Para reconectarlo: incluir este script en la página y volver a poner
 // el botón #toggle-theme. El CSS de ambas paletas se mantiene en index.css.
 
-$(document).ready(function () {
+document.addEventListener("DOMContentLoaded", function () {
     const savedTheme = localStorage.getItem("theme");
 
     document.documentElement.classList.add("no-color-transition");
