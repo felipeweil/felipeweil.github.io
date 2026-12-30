@@ -11,7 +11,6 @@
     --title-color: #4FB3A4;
     --genre-color: #C27076;
     --strong-color: #8DA60F;
-    --hover-color: #D498A3;
     
     --btn-bg-gradient: linear-gradient(180deg, #D7D7D3 0%, #FDFCF7 100%);
     --btn-bg-active-gradient: linear-gradient(180deg, #b4b4b2 0%, #FDFCF7 100%);
@@ -141,15 +140,6 @@ section {
 ul, ol {
     padding-left: var(--tab-size);
 }
-
-.no-color-transition * {
-    transition: background-color 0s !important;
-    transition: color 0s !important;
-    transition: border-color 0s !important;
-}
-
-
-
 
 
 /* TXT CLASSES */
@@ -386,10 +376,6 @@ button:active {
     box-sizing: border-box;
 }
 
-.fit-content {
-    width: fit-content;
-}
-
 .flex-column {
     display: flex;
     flex-direction: column;
@@ -428,47 +414,9 @@ button:active {
     align-items: center;
 }
 
-.w-100 {
-    width: 100%;
-}
-
-.m-1 {
-    margin: 1rem;
-}
-
-.mv-1 {
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-}
-
-.mv-2 {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-}
-
 .mh-25 {
     margin-left: 25%;
     margin-right: 25%;
-}
-
-#mh-4 {
-    margin-left: 4rem;
-}
-
-.p-1 {
-    padding: 1rem;
-}
-.p-2 {
-    padding: 2rem;
-}
-
-.pv-1 {
-    padding-top: 1rem;
-    padding-bottom: 1rem;
-} 
-.ph-2 {
-    padding-left: 2rem;
-    padding-right: 2rem;
 }
 
 .flex-start{
@@ -480,16 +428,6 @@ button:active {
     margin-top: auto;
     /* position: absolute;
     bottom: 0px; */
-}
-
-.z-1 {
-    position: relative;
-    z-index: 1;
-}
-
-.z-2 {
-    position: relative;
-    z-index: 2;
 }
 
 
@@ -506,11 +444,10 @@ button:active {
 
 /* ID's */
 #sticky {
-    background-color: var(--bg-color);
+    background-color: transparent;
     margin: 0%;
     padding: 1rem;
-    /* border-width: 1px; */
-    box-shadow: var(--shadow-mid);
+    box-shadow: none;
     position: sticky;
     top: 0;
     
@@ -523,10 +460,22 @@ button:active {
     z-index: 1;
 }
 
-#home-btn {
-    position: absolute;
-    top: 1rem;
-    left: 1rem;
+#sticky button {
+    background: var(--bg-color);
+    color: var(--contrast-color);
+    padding: 0 1rem;
+}
+
+#sticky button:hover {
+    transform: none;
+    background: var(--contrast-color);
+    color: var(--bg-color);
+    border-color: transparent;
+    box-shadow: none;
+}
+
+#sticky button:hover * {
+    color: var(--bg-color);
 }
 
 #intro-cont {

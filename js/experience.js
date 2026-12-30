@@ -33,32 +33,6 @@ function parseFecha(txt) {
   return null;
 }
 
-// Parser CSV con comillas; detecta coma o punto y coma
-function parseCSV(texto) {
-  texto = texto.replace(/^\uFEFF/, '');
-  const primera = texto.split(/\r?\n/)[0];
-  const sep = (primera.match(/;/g) || []).length > (primera.match(/,/g) || []).length ? ';' : ',';
-  const filas = [];
-  let fila = [], campo = '', comillas = false;
-  for (let i = 0; i < texto.length; i++) {
-    const c = texto[i];
-    if (comillas) {
-      if (c === '"' && texto[i + 1] === '"') { campo += '"'; i++; }
-      else if (c === '"') comillas = false;
-      else campo += c;
-    } else if (c === '"') comillas = true;
-    else if (c === sep) { fila.push(campo); campo = ''; }
-    else if (c === '\n' || c === '\r') {
-      if (c === '\r' && texto[i + 1] === '\n') i++;
-      fila.push(campo); filas.push(fila); fila = []; campo = '';
-    } else campo += c;
-  }
-  if (campo || fila.length) { fila.push(campo); filas.push(fila); }
-  const [cab, ...datos] = filas.filter(f => f.some(x => x.trim()));
-  const claves = cab.map(h => h.trim());
-  return datos.map(f => Object.fromEntries(claves.map((k, i) => [k, (f[i] || '').trim()])));
-}
-
 function ordenar(items) {
   return items.sort((a, b) => {
     const aPres = a.hasta === Infinity, bPres = b.hasta === Infinity;
@@ -124,7 +98,7 @@ async function cargarExperiencia() {
       cont.append(enter);
     });
   } catch (e) {
-    console.error('No se pudo cargar el CSV', e);
+    console.error('No se pudo cargar la experiencia', e);
   }
 }
 
